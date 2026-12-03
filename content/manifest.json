@@ -6,6 +6,11 @@
       "size": 1361
     },
     {
+      "path": "mods/1.0.0.jar",
+      "sha256": "b01cf6322ce3c0bd573314cc5da39b846c6c2a049f3e20eb2cd19ce72203993b",
+      "size": 745974
+    },
+    {
       "path": "mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
       "sha256": "6c27d16aa715ac6613a55fc463739e2c7b78279e4e4c4cede299e4a2d4a70f08",
       "size": 76237
