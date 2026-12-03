@@ -10,7 +10,7 @@
 
 ## Админка
 
-1. Открой **«Админ» → «Создать токен в GitHub»**. Выбери репозиторий `pullyfy/ReagRP-Launcher` и выдай токену разрешение **Contents → Read and write**.
+1. Создай токен под своим аккаунтом GitHub. **Владелец репозитория** может открыть **«Админ» → «Создать токен в GitHub»**, выбрать `pullyfy/ReagRP-Launcher` и выдать **Contents → Read and write**. **Приглашённому коллаборатору** с доступом **Write** нужен [Personal access token (classic)](https://github.com/settings/tokens/new) с разрешением `public_repo`. Кнопка в лаунчере открывает форму fine-grained токена, которым GitHub ограничивает запись для коллабораторов. [Документация GitHub](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#fine-grained-personal-access-tokens-limitations)
 2. Вставь токен в лаунчер и нажми **«Войти»**.
 3. Выбери папку `mods` или `config`. Можно загружать файлы и целые папки, редактировать текстовые конфиги и удалять выбранные файлы. Адрес Minecraft-сервера меняется через кнопку **«Сервер игры»**.
 4. Нажми **«Опубликовать»**. До этого изменения остаются в черновике. При публикации лаунчер обновит файлы и манифест одним коммитом.
