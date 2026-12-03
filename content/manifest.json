@@ -11,11 +11,6 @@
       "size": 76237
     },
     {
-      "path": "mods/appleskin-forge-mc1.20.1-2.5.1.jar",
-      "sha256": "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426",
-      "size": 47428
-    },
-    {
       "path": "mods/skinlayers3d-forge-1.11.2-mc1.20.1.jar",
       "sha256": "2d35eff3e2642e8a6f7fb4cc7461211699ee2e32b9644e0d3b3bd6ba1574551c",
       "size": 2168901
