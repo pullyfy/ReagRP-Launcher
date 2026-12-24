@@ -1,0 +1,713 @@
+{
+  // ---------------------------------------------------------------------------------------------------------------------------------
+  //                                            ReagItemReducter by ReagRP
+  // ---------------------------------------------------------------------------------------------------------------------------------
+  //                                                        Overrides Config 
+  //                                Reloaded via datapack reload (/reload) or by restarting the game
+  // ---------------------------------------------------------------------------------------------------------------------------------
+  // Option Index:
+  //       item        :           The item's identifier. You can get this using the autocomplete of the /give command.
+  //       slot        :           A list of slots where the attributes should be applied.
+  //       attribute   :           The Identifier of the attribute. You can get it using the autocomplete of the /attribute command.
+  //       value       :           The value of the desired attribute. You can use negatives too, must be a decimal number.
+  //       operation   :           The operation to calculate the attribute. Addition or Multiply.
+  //       unbreakable :           Whether or not the item should be unbreakable.
+  //       force_unbreakable :     Force the unbreakable tag over other mods. Setting this to true will break the Hardening Catalyst from Things from being used on that item!
+  // ---------------------------------------------------------------------------------------------------------------------------------
+  // Slots:
+  //       mainhand    :   The main hand slot.
+  //       offhand     :   The off hand slot.
+  //       head        :   The head slot.
+  //       chest       :   The chest slot.
+  //       legs        :   The legs slot.
+  //       feet        :   The boots slot
+  // ------------------------------------------------------------------------------------------------------------------------------
+  // The example showcases a config to add +10 attack damage and +20% attack speed to an "example_item", on both the main hand and off hand.
+  "items": [
+    {
+      "item": "examplemod:example_item",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 10.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.2,
+          "operation": "MULTIPLY_BASE"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "minecraft:diamond_sword",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_chance",
+          "value": 0.087,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "minecraft:wooden_sword",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_damage",
+          "value": 0.03,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "minecraft:stone_sword",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_chance",
+          "value": 0.021,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "minecraft:iron_sword",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.09,
+          "operation": "MULTIPLY_BASE"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "minecraft:golden_sword",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_damage",
+          "value": 0.041,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "minecraft:netherite_sword",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_damage",
+          "value": 0.121,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "minecraft:wooden_axe",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_chance",
+          "value": 0.021,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "minecraft:stone_axe",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_damage",
+          "value": 0.061,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "minecraft:iron_axe",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "value": 0.081,
+          "operation": "MULTIPLY_BASE"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "minecraft:diamond_axe",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.061,
+          "operation": "MULTIPLY_BASE"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "minecraft:netherite_axe",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_damage",
+          "value": 0.158,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "minecraft:golden_axe",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.181,
+          "operation": "MULTIPLY_BASE"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "minecraft:bow",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_damage",
+          "value": 0.148,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "minecraft:crossbow",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_chance",
+          "value": 0.104,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "aquaculture:neptunium_sword",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_damage",
+          "value": 0.178,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "aquaculture:neptunium_axe",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_chance",
+          "value": 0.094,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "aquaculture:neptunium_bow",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_damage",
+          "value": 0.199,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "attributeslib:arrow_damage",
+          "value": 0.115,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "aquaculture:neptunium_helmet",
+      "affected_slots": [
+        "head"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "value": 0.054,
+          "operation": "MULTIPLY_BASE"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "aquaculture:neptunium_chestplate",
+      "affected_slots": [
+        "chest"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "value": 0.054,
+          "operation": "MULTIPLY_BASE"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "aquaculture:neptunium_leggings",
+      "affected_slots": [
+        "legs"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "value": 0.054,
+          "operation": "MULTIPLY_BASE"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "aquaculture:neptunium_boots",
+      "affected_slots": [
+        "feet"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "value": 0.054,
+          "operation": "MULTIPLY_BASE"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "reagrp:sopper_sword",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_damage",
+          "value": 0.057,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "reagrp:sopper_axe",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:dodge_chance",
+          "value": 0.044,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "reagrp:modified_iron_sword",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_chance",
+          "value": 0.074,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "reagrp:modified_diamond_sword",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_damage",
+          "value": 0.181,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "reagrp:modified_netherite_sword",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_chance",
+          "value": 0.134,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "reagrp:knight_axe",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_damage",
+          "value": 0.1784,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "reagrp:kocaberserka",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_damage",
+          "value": 0.3584,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "reagrp:dominator_sword",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_damage",
+          "value": 0.7384,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "minecraft:elytra",
+      "affected_slots": [
+        "chest"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.3814,
+          "operation": "MULTIPLY_BASE"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "reagrp:katana_null",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_chance",
+          "value": 0.2287,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "reagrp:shoot_null_katana",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_chance",
+          "value": -11110.2287,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "attributeslib:crit_damage",
+          "value": -11110.2287,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": -11110.2287,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "attributeslib:arrow_damage",
+          "value": -11110.2287,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "reagrp:stonegolemmolot",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_damage",
+          "value": 0.3687,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "reagrp:iron_kuvalda",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_damage",
+          "value": 0.2645,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "reagrp:rogatka",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_chance",
+          "value": 0.1145,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+	{
+      "item": "reagrp:expertbow",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_damage",
+          "value": 0.2213,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+ 	{
+      "item": "reagrp:fastbow",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_damage",
+          "value": 0.0653,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+ 	{
+      "item": "reagrp:posohbubblegreen",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_damage",
+          "value": 0.1539,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+ 	{
+      "item": "reagrp:posohfire",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_chance",
+          "value": 0.0789,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+ 	{
+      "item": "reagrp:posohteleport",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.1231,
+          "operation": "MULTIPLY_BASE"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+ 	{
+      "item": "reagrp:frozen_helmet",
+      "affected_slots": [
+        "head"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_chance",
+          "value": 0.015,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+ 	{
+      "item": "reagrp:frozen_chestplate",
+      "affected_slots": [
+        "chest"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_chance",
+          "value": 0.015,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+ 	{
+      "item": "reagrp:frozen_leggings",
+      "affected_slots": [
+        "legs"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "attributeslib:crit_chance",
+          "value": 0.015,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    }
+  ]
+}
