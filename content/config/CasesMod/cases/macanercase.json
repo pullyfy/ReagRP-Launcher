@@ -1,0 +1,156 @@
+{
+  "caseName": "Кейс Оазиса", //reagrp:oasjungbow reagrp:oasisjungsword reagrp:jungoasbanana reagrp:jungoasis_helmet reagrp:jungoasiscoins reagrp:jungoasnemoloko reagrp:jungoastacoo
+  "caseId": 3,
+  "XP_price": false,        // If true, the player must have enough XP levels to open the case. Set "XP" to the required level cost.
+  "XP": 1,
+  "Item_price": false,        // If true, the player must have the specified item to open the case. Set "Item" and "Item_count" accordingly.
+  "Item": "minecraft:chest{BlockEntityTag:{Items:[{Slot:0,id:acacia_fence,Count:1},{Slot:15,id:acacia_slab,Count:1}]},Enchantments:[{lvl:1,id:depth_strider}]}",
+  "Item_count": 1,
+  "Command_price": false,        // If true, the command must execute successfully (return value > 0) to allow the case to be opened.
+  "Command": "/give %player% minecraft:chest",        // Use %player% as a placeholder for the name of the player opening the case.
+"loot": [
+    {
+      "item": "minecraft:chest",
+      "min": 1,
+      "max": 2,
+      "chance": 14.88,
+      "rarity": "epic",
+      "NBT": "BlockEntityTag:{Items:[{Slot:0,id:'reagrp:talik_5',Count:31},{Slot:15,id:'reagrp:curiotalik_1',Count:31},{Slot:6,id:'reagrp:curiotalik_4',Count:31},{Slot:12,id:'reagrp:curiotalik_2',Count:31},{Slot:11,id:'reagrp:curiotalik_3',Count:31}]},Enchantments:[{lvl:1,id:depth_strider}]"
+    },
+    {
+      "item": "minecraft:netherite_scrap",
+      "min": 1,
+      "max": 1,
+      "chance": 2.56,
+      "rarity": "legendary"
+    },
+    {
+      "item": "minecraft:gold_ingot",
+      "min": 3,
+      "max": 6,
+      "chance": 13.65,
+      "rarity": "common"
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "min": 4,
+      "max": 8,
+      "chance": 27.31,
+      "rarity": "common"
+    },
+    {
+      "item": "minecraft:emerald",
+      "min": 1,
+      "max": 27,
+      "chance": 5.97,
+      "rarity": "rare"
+    },
+    {
+      "item": "minecraft:enchanted_golden_apple",
+      "min": 1,
+      "max": 3,
+      "chance": 4.26,
+      "rarity": "legendary"
+    },
+    {
+      "item": "reagrp:talik_7",
+      "min": 1,
+      "max": 1,
+      "chance": 3.41,
+      "rarity": "epic",
+      "displayName": "§6★ Талисман Оазиса ★",
+      "customModelData": 1,
+      "attributes": [
+        { "name": "minecraft:generic.luck", "value": 3.4510, "slot": "offhand" },
+        { "name": "minecraft:generic.armor", "value": 5.7630,  "slot": "offhand"    }
+      ],
+      "enchantments": [
+        { "id": "minecraft:sharpness",  "level": 3 },
+        { "id": "minecraft:unbreaking", "level": 2 },
+        { "id": "minecraft:thorns",    "level": 3 }
+      ]
+    },
+    {
+      "item": "minecraft:bow",
+      "min": 1,
+      "max": 1,
+      "chance": 4.26,
+      "rarity": "uncommon",
+      "enchantments": [
+        { "id": "minecraft:power",      "level": 5 },
+        { "id": "minecraft:infinity",   "level": 1 }
+      ]
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "min": 1,
+      "max": 1,
+      "chance": 6.83,
+      "rarity": "rare",
+      "displayName": "§bProtection V Book",
+      "enchantments": [
+        { "id": "minecraft:protection", "level": 5 }
+      ]
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "min": 1,
+      "max": 1,
+      "chance": 6.83,
+      "rarity": "rare",
+      "displayName": "§bSharpness VI Book",
+      "enchantments": [
+        { "id": "minecraft:sharpness", "level": 6 }
+      ]
+    },
+    {
+      "item": "reagrp:oasjungbow",
+      "min": 1,
+      "max": 1,
+      "chance": 1.43,
+      "rarity": "legendary"
+    },
+    {
+      "item": "reagrp:oasisjungsword",
+      "min": 1,
+      "max": 1,
+      "chance": 1.43,
+      "rarity": "legendary"
+    },
+    {
+      "item": "reagrp:jungoasbanana",
+      "min": 1,
+      "max": 1,
+      "chance": 1.43,
+      "rarity": "legendary"
+    },
+    {
+      "item": "reagrp:jungoasis_helmet",
+      "min": 1,
+      "max": 1,
+      "chance": 1.43,
+      "rarity": "legendary"
+    },
+    {
+      "item": "reagrp:jungoasiscoins",
+      "min": 1,
+      "max": 1,
+      "chance": 1.43,
+      "rarity": "legendary"
+    },
+    {
+      "item": "reagrp:jungoasnemoloko",
+      "min": 1,
+      "max": 1,
+      "chance": 1.43,
+      "rarity": "legendary"
+    },
+    {
+      "item": "reagrp:jungoastacoo",
+      "min": 1,
+      "max": 1,
+      "chance": 1.43,
+      "rarity": "legendary"
+    }
+  ]
+}

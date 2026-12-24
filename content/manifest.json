@@ -1,19 +1,219 @@
 {
   "files": [
     {
-      "path": "config/appleskin-client.toml",
-      "sha256": "e6609ffbea927ee6390b1317bb6f3abb3f31ee591ca5c1d5e748f5e625fefea1",
-      "size": 1361
+      "path": "config/CasesMod/CasesMod.yml",
+      "sha256": "55fe4032dcfee0cae9a21e93d5135b94342b6116242353dc8f83e6fcb9ffd7c1",
+      "size": 1965
     },
     {
-      "path": "mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
-      "sha256": "6c27d16aa715ac6613a55fc463739e2c7b78279e4e4c4cede299e4a2d4a70f08",
-      "size": 76237
+      "path": "config/CasesMod/cases/default.json",
+      "sha256": "d511916d511c7c7449fd195c25e1e5be9de975a62f94380c43edd783b1fc3761",
+      "size": 2876
     },
     {
-      "path": "mods/skinlayers3d-forge-1.11.2-mc1.20.1.jar",
-      "sha256": "2d35eff3e2642e8a6f7fb4cc7461211699ee2e32b9644e0d3b3bd6ba1574551c",
-      "size": 2168901
+      "path": "config/CasesMod/cases/fishercase.json",
+      "sha256": "0e8f9dfef2c049bb40ef5786dd181ad1f0c1cb3817e871f6b81c60b9c4d615f4",
+      "size": 5366
+    },
+    {
+      "path": "config/CasesMod/cases/macancase.json",
+      "sha256": "fcf8edb7595d11c4b1bdcb0a9d6ddbc4b0386562ae2778f118fc0be88b37b9f4",
+      "size": 1852
+    },
+    {
+      "path": "config/CasesMod/cases/macanercase.json",
+      "sha256": "09bec5074e7f272348b82907d285e86241c59bfe73ad9f43c86f743cb0f3f392",
+      "size": 4373
+    },
+    {
+      "path": "config/RPG-HUD",
+      "sha256": "3bca20a67e6097705b9c245bc72b31b7f78986863b4c5268a5a82d4041c4b648",
+      "size": 2814
+    },
+    {
+      "path": "mods/ApothicAttributes-1.20.1-1.3.7.jar",
+      "sha256": "68487b11c0d4e2f67a85f2b04bf65e99ac15294f2923f4391f83e9542293187a",
+      "size": 227511
+    },
+    {
+      "path": "mods/Aquaculture-1.20.1-2.5.7.jar",
+      "sha256": "4c96cf0dd3363a8e15f9ef6b6bfc00ac7d4791e8e9eeebe19b8092c59e800f8f",
+      "size": 601839
+    },
+    {
+      "path": "mods/AttributeFix-Forge-1.20.1-21.0.5.jar",
+      "sha256": "43ccfd91c1a24d1b3c9d3ccf2dd6a86e9f0c2ba442b111a2238fbff3cf88af11",
+      "size": 19499
+    },
+    {
+      "path": "mods/BrutalNightmare-v5.8_MOD.jar",
+      "sha256": "6e7e5414b946ce620f0f71ae24918e483be5d4cb9d5531ccdcca6fe01604bb0f",
+      "size": 900032
+    },
+    {
+      "path": "mods/CasesMod-forge-1.1.0-1.20.1.jar",
+      "sha256": "590f802d9c3079fe75e697acbc240bd8aeccecb363a1fecfa707d6da370a89cd",
+      "size": 231831
+    },
+    {
+      "path": "mods/CustomNPCs-1.20.1-GBPort-Unofficial-1.20.1.20260711.jar",
+      "sha256": "604916a1cd0949fd426cab5fad8f839037d7e6f74d9f18a9afbeaa7731edfc38",
+      "size": 10873769
+    },
+    {
+      "path": "mods/FokusAPI-v4.5_MOD.jar",
+      "sha256": "9bf3b32674797a7e61c42ffefd9ed2c1526ef16329fa6dd11c97a3d357a85723",
+      "size": 65846
+    },
+    {
+      "path": "mods/JustEnoughResources-1.20.1-1.4.0.247.jar",
+      "sha256": "cfea462b5ab4f15b38da6003f7d151bdbb68fa5af30084ae81b8ac0970d7aaae",
+      "size": 276231
+    },
+    {
+      "path": "mods/Placebo-1.20.1-8.6.3.jar",
+      "sha256": "1cdf906cfbcbb5e5be2ef1bb721f79a24b01bd2ac559c8cdbfb7693f62421571",
+      "size": 282474
+    },
+    {
+      "path": "mods/[1.20.1][Forge] RPG-HUD-3.13.jar",
+      "sha256": "ffbbd2b69c20b5f3ce326d04ecc7636208ff5f61d1ddd94a0ff1224f8d559b09",
+      "size": 223013
+    },
+    {
+      "path": "mods/athena-forge-1.20.1-3.1.2.jar",
+      "sha256": "64eec9cffb8847a459536096ac396b135ffb07c7d9d13c6a47d9cd7b251276ab",
+      "size": 91808
+    },
+    {
+      "path": "mods/balm-forge-1.20.1-7.3.42.jar",
+      "sha256": "bacef3f365dc41a786deff1384a221302ce6aefc2a91eb765f85a5a641a9b408",
+      "size": 561670
+    },
+    {
+      "path": "mods/chipped-forge-1.20.1-3.0.7.jar",
+      "sha256": "300e02535342b710fb34409821de9d097b0d8b17f56a57a17d75d05c4c1c5b63",
+      "size": 15060263
+    },
+    {
+      "path": "mods/curios-forge-5.14.1+1.20.1.jar",
+      "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+      "size": 398066
+    },
+    {
+      "path": "mods/enhancedai-3.3.7.3.jar",
+      "sha256": "96b6a76f48c0ecc9f80ba95e1bfe19723f92238143b9918095d44141ec55acfe",
+      "size": 1387579
+    },
+    {
+      "path": "mods/geckolib-forge-1.20.1-4.8.4.jar",
+      "sha256": "c04abba4fd354dd8c0e8a732f1f05f4dca893d2e1d962b2ab128bbd411478747",
+      "size": 1038209
+    },
+    {
+      "path": "mods/incontrol-1.20-9.4.6.jar",
+      "sha256": "85d64d0f81f6eb6e1e2fa2a97a0aeabcea9e371498c3853b12c3697891e57f2c",
+      "size": 361894
+    },
+    {
+      "path": "mods/insanelib-1.23.4.6.jar",
+      "sha256": "cadc3902d8bb6d454f6b5039381da3995220640a1945b65400a2a16f4052a318",
+      "size": 369931
+    },
+    {
+      "path": "mods/jei-1.20.1-forge-15.20.0.134.jar",
+      "sha256": "7cc9f12b02e5ab625933c67dac819ff873a7508728b66e6077b13704e98c478e",
+      "size": 1412399
+    },
+    {
+      "path": "mods/kotlinforforge-4.12.0-all.jar",
+      "sha256": "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae",
+      "size": 7442998
+    },
+    {
+      "path": "mods/lavafishing-1.20.1-1.2.0-all.jar",
+      "sha256": "841d4c078b81c7578f4f81a545474e2512f794e45bb5bc1d2a6e0045a58e5dba",
+      "size": 623970
+    },
+    {
+      "path": "mods/modification_of_critical_hit-1.20.1-forge-1.0.jar",
+      "sha256": "71caca2f38a23c0d593352202d7146a6aed14f6d25bef520d77693b24010c15b",
+      "size": 345505
+    },
+    {
+      "path": "mods/portalmod-1.0.0.jar",
+      "sha256": "f35078c639ef0b7e2810b685dcb2dacb5b9071ffa4c3675d4403af3f088c6595",
+      "size": 107935
+    },
+    {
+      "path": "mods/powerdrop-1.19.2-2.1.2.jar",
+      "sha256": "3b6025d99cdce773f349e5e537956d03e1819c7a9cefe7b910723ef8ba448145",
+      "size": 107194
+    },
+    {
+      "path": "mods/quality_equipment-1.6-forge_neoforge-1.20.1.jar",
+      "sha256": "b4220fa0fb84def3140968ed1acac166358bbbfda611088999fdd4829a59e7a2",
+      "size": 139530
+    },
+    {
+      "path": "mods/reactify-1.4.b0_MOD.jar",
+      "sha256": "7903dcfb514fde1c9234d2b53ef98b943615647ea7350347a83f3b86126b99b3",
+      "size": 9350
+    },
+    {
+      "path": "mods/reagactions-2.0.3.jar",
+      "sha256": "0c5f5a4c1cbefe00bb49d073a452082497d4c71e61fbe24766b2b89b799a2786",
+      "size": 505728
+    },
+    {
+      "path": "mods/reagitemreduct-1.0.0.jar",
+      "sha256": "9ac8b49739ce397946372a1c8a4f8a73c069bbba6479d278311c194970b5ec29",
+      "size": 13393
+    },
+    {
+      "path": "mods/reagmobsorter-1.0.0.jar",
+      "sha256": "5fe2b7efd1bf3b5178d40e125a66fe69e42de77a9c0d2e087f2e9d43d4dc3603",
+      "size": 6727
+    },
+    {
+      "path": "mods/reagrp-0.10.1-forge-1.20.1.jar",
+      "sha256": "e2bc203ee302279a276322a2ac0a60e98af7802b597f66b0c1503398061bb928",
+      "size": 32876002
+    },
+    {
+      "path": "mods/reagrp_taliks-1.0.1.jar",
+      "sha256": "558e83c69038a8f11dcffb123d18741dd2ea518d3cb67ff52d1ad1b09ef04c2f",
+      "size": 64978
+    },
+    {
+      "path": "mods/resourcefullib-forge-1.20.1-2.1.29.jar",
+      "sha256": "b13afb95231d88e1caea5a045967e0fc291b29020b0d26ad39e6f9e9a551fee8",
+      "size": 432753
+    },
+    {
+      "path": "mods/sophisticatedbackpacks-1.20.1-3.26.3.2157.jar",
+      "sha256": "6ab4a0cb739a6c11442a73d1b5f42c40c2ae93b31162fa63d81e1b66706e9e31",
+      "size": 1223451
+    },
+    {
+      "path": "mods/sophisticatedcore-1.20.1-1.5.1.2335.jar",
+      "sha256": "d9f02d479d49b2aeb606dfc0ff3bd43991229ca89c85585f9d3be9abf17a40cc",
+      "size": 1734797
+    },
+    {
+      "path": "mods/sophisticatedstorage-1.20.1-1.4.86.2131.jar",
+      "sha256": "32a355cfd08f8c7e267bd0ae99eede729be6a3f84ea8d17998631a3ed373d74b",
+      "size": 1867686
+    },
+    {
+      "path": "mods/testbosses-1.3.3.jar",
+      "sha256": "a6f87e14e7629912f613719ab417f0e199db5618c3793f4c48a588e96efc9843",
+      "size": 1139347
+    },
+    {
+      "path": "mods/xaerominimap-forge-1.20.1-26.4.2.jar",
+      "sha256": "8143f332ed20a61a518692b42c793e021b6bd2d0d9d61cf3938fb9cfa07eb59c",
+      "size": 2195245
     }
   ],
   "server": {

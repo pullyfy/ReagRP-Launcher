@@ -1,0 +1,56 @@
+{
+  "caseName": "MACANArficactandMore",
+  "caseId": 2,
+  "XP_price": false,        // If true, the player must have enough XP levels to open the case. Set "XP" to the required level cost.
+  "XP": 1,
+  "Item_price": false,        // If true, the player must have the specified item to open the case. Set "Item" and "Item_count" accordingly.
+  "Item": "minecraft:chest{BlockEntityTag:{Items:[{Slot:0,id:acacia_fence,Count:1},{Slot:15,id:acacia_slab,Count:1}]},Enchantments:[{lvl:1,id:depth_strider}]}",
+  "Item_count": 1,
+  "Command_price": false,        // If true, the command must execute successfully (return value > 0) to allow the case to be opened.
+  "Command": "/give %player% minecraft:chest",        // Use %player% as a placeholder for the name of the player opening the case.
+  "loot": [
+    {
+      "item": "minecraft:chest",
+      "min": 1,
+      "max": 2,
+      "chance": 25,
+      "rarity": "legendary",
+      "NBT": "BlockEntityTag:{Items:[{Slot:0,id:'reagrp:talik_5',Count:31},{Slot:15,id:'reagrp:curiotalik_1',Count:31},{Slot:6,id:'reagrp:curiotalik_4',Count:31},{Slot:12,id:'reagrp:curiotalik_2',Count:31},{Slot:11,id:'reagrp:curiotalik_3',Count:31}]},Enchantments:[{lvl:1,id:depth_strider}]"
+    },
+    {
+      "item": "reagrp:talik_5",
+      "min": 12,
+      "max": 32,
+      "chance": 15,
+      "rarity": "epic"
+    },
+    {
+      "item": "reagrp:curiotalik_1",
+      "min": 12,
+      "max": 32,
+      "chance": 15,
+      "rarity": "epic"
+    },
+    {
+      "item": "reagrp:curiotalik_2",
+      "min": 12,
+      "max": 32,
+      "chance": 15,
+      "rarity": "epic"
+    },
+    {
+      "item": "reagrp:curiotalik_3",
+      "min": 12,
+      "max": 32,
+      "chance": 15,
+      "rarity": "epic"
+    },
+    {
+      "item": "reagrp:curiotalik_4",
+      "min": 12,
+      "max": 32,
+      "chance": 15,
+      "rarity": "epic"
+    }
+  ]
+}
