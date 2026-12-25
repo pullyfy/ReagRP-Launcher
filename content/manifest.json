@@ -27,8 +27,8 @@
     },
     {
       "path": "config/RPG-HUD",
-      "sha256": "3bca20a67e6097705b9c245bc72b31b7f78986863b4c5268a5a82d4041c4b648",
-      "size": 2814
+      "sha256": "1b18ed3c6787d28507ada4c3ffefbba645fda917230a1ed015a04138c7a039cc",
+      "size": 2820
     },
     {
       "path": "config/reagitemreduct_config.json5",
