@@ -116,9 +116,9 @@
       "size": 1387579
     },
     {
-      "path": "mods/geckolib-forge-1.20.1-4.8.4.jar",
-      "sha256": "c04abba4fd354dd8c0e8a732f1f05f4dca893d2e1d962b2ab128bbd411478747",
-      "size": 1038209
+      "path": "mods/geckolib-forge-1.20.1-4.8.6.jar",
+      "sha256": "6a7b96faf47ff6f925a0934795a3a61fca098fb82881f5be5b48bb6e18ab4019",
+      "size": 1045192
     },
     {
       "path": "mods/incontrol-1.20-9.4.6.jar",
