@@ -166,9 +166,9 @@
       "size": 9350
     },
     {
-      "path": "mods/reagactions-2.0.11.jar",
-      "sha256": "9dde66c2c9fb3f6651325c24317ec9c9b89aaacd374f34fbcf3045ce88757cc6",
-      "size": 518247
+      "path": "mods/reagactions-2.0.13.jar",
+      "sha256": "71f8c96439e3ef07516c00b8943b5879f543e3a4357305b4a2a946ee175829fd",
+      "size": 526325
     },
     {
       "path": "mods/reagitemreduct-1.0.0.jar",
