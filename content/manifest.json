@@ -81,6 +81,11 @@
       "size": 282474
     },
     {
+      "path": "mods/StormGear-1.14.2.jar",
+      "sha256": "8d23a997004350ccca8f416f2b1e62ef5636d6e25cd3da6c50936bd4b20729be",
+      "size": 306492
+    },
+    {
       "path": "mods/[1.20.1][Forge] RPG-HUD-3.13.jar",
       "sha256": "ffbbd2b69c20b5f3ce326d04ecc7636208ff5f61d1ddd94a0ff1224f8d559b09",
       "size": 223013
