@@ -515,37 +515,7 @@
       "force_unbreakable": false
     },
 	{
-      "item": "reagrp:shoot_null_katana",
-      "affected_slots": [
-        "mainhand"
-      ],
-      "attribute_overrides": [
-        {
-          "attribute": "attributeslib:crit_chance",
-          "value": -11110.2287,
-          "operation": "ADDITION"
-        },
-        {
-          "attribute": "attributeslib:crit_damage",
-          "value": -11110.2287,
-          "operation": "ADDITION"
-        },
-        {
-          "attribute": "minecraft:generic.attack_damage",
-          "value": -11110.2287,
-          "operation": "ADDITION"
-        },
-        {
-          "attribute": "attributeslib:arrow_damage",
-          "value": -11110.2287,
-          "operation": "ADDITION"
-        }
-      ],
-      "unbreakable": false,
-      "force_unbreakable": false
-    },
-	{
-      "item": "reagrp:stonegolemmolot",
+      "item": "testbosses:golem_hammer",
       "affected_slots": [
         "mainhand"
       ],
@@ -605,7 +575,7 @@
       "force_unbreakable": false
     },
  	{
-      "item": "reagrp:fastbow",
+      "item": "stormgear:machine_bow",
       "affected_slots": [
         "mainhand"
       ],
@@ -620,7 +590,7 @@
       "force_unbreakable": false
     },
  	{
-      "item": "reagrp:posohbubblegreen",
+      "item": "stormgear:bubble_staff",
       "affected_slots": [
         "mainhand"
       ],
@@ -635,7 +605,7 @@
       "force_unbreakable": false
     },
  	{
-      "item": "reagrp:posohfire",
+      "item": "stormgear:fire_staff",
       "affected_slots": [
         "mainhand"
       ],
@@ -650,7 +620,7 @@
       "force_unbreakable": false
     },
  	{
-      "item": "reagrp:posohteleport",
+      "item": "stormgear:teleport_staff",
       "affected_slots": [
         "mainhand"
       ],
