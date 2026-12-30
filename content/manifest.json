@@ -216,9 +216,9 @@
       "size": 1867686
     },
     {
-      "path": "mods/testbosses-1.5.0.jar",
-      "sha256": "1216f7ab6d5345085534dacb0de32e7c99dc8deb1d6384747cea1533f83501ee",
-      "size": 2215543
+      "path": "mods/testbosses-1.5.1.jar",
+      "sha256": "b3444f828e4afb6b600d442b300154a27859770bc0b24f68d90ca3ee80c15a18",
+      "size": 2215557
     },
     {
       "path": "mods/xaerominimap-forge-1.20.1-26.4.2.jar",
