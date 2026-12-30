@@ -81,9 +81,9 @@
       "size": 282474
     },
     {
-      "path": "mods/StormGear-1.19.3.jar",
-      "sha256": "5941764da69ae06942ccd26894c67028dd220c8cbaa6e676e799f3726410883f",
-      "size": 448835
+      "path": "mods/StormGear-1.19.4.jar",
+      "sha256": "334be798cc01a45b997d8b2a4842b27de07e08dceff09b33dafb931418dcc034",
+      "size": 451068
     },
     {
       "path": "mods/[1.20.1][Forge] RPG-HUD-3.13.jar",
@@ -216,9 +216,9 @@
       "size": 1867686
     },
     {
-      "path": "mods/testbosses-1.4.2.jar",
-      "sha256": "e4eb681361f2660f46eeca3d76d28dd059538b1fc56269d1e7e2a09f1ed28dba",
-      "size": 2201875
+      "path": "mods/testbosses-1.4.5.jar",
+      "sha256": "e1250aa0f708af479ce36800765c3fa5696834de1a78063942aff81d02c213b6",
+      "size": 2205029
     },
     {
       "path": "mods/xaerominimap-forge-1.20.1-26.4.2.jar",
